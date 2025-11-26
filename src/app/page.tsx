@@ -72,7 +72,7 @@ export default function Home() {
               </div>
               <div className="w-full max-w-[600px] mx-auto">
                 <Image
-                  src="https://www.conexasaude.com.br/img/Background/user-mobile-conexa-photo-compressed.webp"
+                  src="https://www.estacaounimed.com.br/fotos/23462346324623.jpg"
                   width="600"
                   height="400"
                   alt="Médico consultando um paciente"
@@ -125,7 +125,7 @@ export default function Home() {
       </main>
       <footer className="flex flex-col gap-2 sm:flex-row py-6 w-full shrink-0 items-center px-4 md:px-6 border-t bg-card">
         <div className="container mx-auto flex justify-center max-w-7xl">
-          <p className="text-xs text-muted-foreground">&copy; 2024 ConsuOnline. Todos os direitos reservados.</p>
+          <p className="text-xs text-muted-foreground">&copy; 2025 ConsuOnline. Todos os direitos reservados.</p>
         </div>
       </footer>
     </div>
