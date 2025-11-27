@@ -1,11 +1,7 @@
-import type { NextConfig } from 'next';
+import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
-  /* Suas outras opções de configuração aqui */
-  
-  // Adicione a linha abaixo para desativar a ferramenta de desenvolvimento
-  devIndicators: false,
-
+  /* config options here */
   typescript: {
     ignoreBuildErrors: true,
   },
@@ -29,6 +25,13 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'www.conexasaude.com.br',
+        port: '',
+        pathname: '/**',
+      },
+      // 👇 Este é o domínio da sua nova imagem
+      {
+        protocol: 'https',
+        hostname: 'www.estacaounimed.com.br',
         port: '',
         pathname: '/**',
       },
